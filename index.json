@@ -1,5 +1,5 @@
 {
-  "cover": "/cover.min.webp",
+  "cover": true,
   "title": "Start",
   "description": "Willkommen auf der offiziellen Webseite des Gartenbauvereins Kößlarn!",
   "icon": "home",

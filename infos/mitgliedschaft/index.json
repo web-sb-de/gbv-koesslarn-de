@@ -1,5 +1,5 @@
 {
-  "cover": "cover.webp",
+  "cover": true,
   "title": "Mitgliedschaft",
   "description": "Werde Teil unseres Vereins! Hier findest du alle Infos zum Beitritt, zu den Beiträgen und deinen Vorteilen.",
   "weight": 2,

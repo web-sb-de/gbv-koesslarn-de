@@ -578,7 +578,7 @@
   "/aktuelles/kategorien": {
     "cover": "/cover.min.webp",
     "title": "Kategorien",
-    "description": "Unsere Vereinsjahre im Überblick.",
+    "description": "Alle Kategorien im Überblick.",
     "icon": "tag",
     "depth": 0,
     "date": "2100-01-01",
@@ -638,7 +638,7 @@
     "children": []
   },
   "/infos/mitgliedschaft": {
-    "cover": "cover.webp",
+    "cover": "/infos/mitgliedschaft/cover.min.webp",
     "title": "Mitgliedschaft",
     "description": "Werde Teil unseres Vereins! Hier findest du alle Infos zum Beitritt, zu den Beiträgen und deinen Vorteilen.",
     "icon": "person_add_alt",
@@ -1317,7 +1317,7 @@
     "children": []
   },
   "/aktuelles/2025/herbstfest": {
-    "cover": "cover.webp",
+    "cover": "/aktuelles/2025/herbstfest/cover.min.webp",
     "title": "Herbstfest 2025",
     "description": "Feiere mit uns das Herbstfest am Sportplatz Kößlarn mit dem traditionellen Kürbiswiegen.",
     "icon": "pumpkin",
@@ -1349,7 +1349,7 @@
     "children": []
   },
   "/aktuelles/2025/kripperlweg": {
-    "cover": "cover.webp",
+    "cover": "/aktuelles/2025/kripperlweg/cover.min.webp",
     "title": "Kripperlweg 2025",
     "description": "Besinnliche Zeit beim Kößlarner Kripperlweg. Entdecke wunderschöne Krippen auf einem Spaziergang.",
     "icon": "star",
