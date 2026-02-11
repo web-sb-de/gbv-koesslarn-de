@@ -16,7 +16,7 @@ Wann ist eine Patienten­verfügung gültig? Warum dürfen Ehepartner oder Angeh
 mit Kaffee und Kuchen und Kinderflohmarkt
 -
 -
-## Jahreshaupt­versammlung
+## Jahres&shy;haupt&shy;versammlung
 ### 17. Mai 2018, 19:00 Uhr
 ### im Gasthaus Bimesmeier
 mit Neuwahlen

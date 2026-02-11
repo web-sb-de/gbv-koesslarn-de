@@ -2,7 +2,7 @@
 # Jahres­programm 2016
 -
 -
-## Jahreshaupt­versammlung
+## Jahres&shy;haupt&shy;versammlung
 ### Donnerstag, 14. April 2016, 19:00 Uhr
 ### im Gasthaus Bimesmeier
 anschl. Vortrag über "Des Gärtners größter Feind" – Humorvoller Vortrag zum verbesserten Verständnis der Schnecken.

@@ -2,7 +2,7 @@
 # Jahres­programm 2017
 -
 -
-## Jahreshaupt­versammlung
+## Jahres&shy;haupt&shy;versammlung
 ### Mittwoch, 08. März 2017, 19:00 Uhr
 ### im Gasthaus Bimesmeier
 anschl. Vortrag über "Gemüseverfrühung" – Referent: Peter Gasteiger

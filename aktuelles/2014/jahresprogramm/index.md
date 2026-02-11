@@ -2,7 +2,7 @@
 # Jahres­programm 2014
 -
 -
-## Jahreshaupt­versammlung
+## Jahres&shy;haupt&shy;versammlung
 ### Donnerstag, 20. März 2014, 19:00 Uhr
 ### im Gasthaus Bimesmeier-Eichler
 anschl. Vortrag über Kräuter, Referentin: Frau Eder

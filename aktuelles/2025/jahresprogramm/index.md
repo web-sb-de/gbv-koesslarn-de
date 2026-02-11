@@ -2,7 +2,7 @@
 # Jahres­programm 2025
 -
 -
-## Jahreshaupt­versammlung
+## Jahres&shy;haupt&shy;versammlung
 ### Donnerstag, 10.04.2025, 19:00 Uhr
 ### im Gasthaus Bimesmeier
 Im Anschluss Vortrag:
@@ -21,7 +21,7 @@ mit Kaffee und Kuchen
 ### Grundschule Kößlarn
 -
 -
-## Brauerei­besichtigung
+## Brauerei&shy;besichtigung
 ### Samstag, 12.07.2025, 16 Uhr
 ### Weissbräu Kößlarn
 -

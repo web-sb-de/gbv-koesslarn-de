@@ -7,7 +7,7 @@
 ### beim Bauhof
 -
 -
-## Jahreshaupt­versammlung
+## Jahres&shy;haupt&shy;versammlung
 ### Donnerstag, 18.04.2024, 19:00 Uhr
 ### im Gasthaus Bimesmeier
 Im Anschluss Vortrag:

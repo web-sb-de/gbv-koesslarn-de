@@ -2,7 +2,7 @@
 # Jahres­programm 2015
 -
 -
-## Jahreshaupt­versammlung
+## Jahres&shy;haupt&shy;versammlung
 ### Donnerstag, 26. März 2015, 19:00 Uhr
 ### im Gasthaus Bimesmeier-Eichler
 anschl. Vortrag über „Seniorengärten pflegeleicht gestalten“

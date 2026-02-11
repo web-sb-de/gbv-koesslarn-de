@@ -8,7 +8,7 @@
 mit Kaffee und Kuchen und Kinderflohmarkt
 -
 -
-## Jahreshaupt­versammlung
+## Jahres&shy;haupt&shy;versammlung
 ### Donnerstag, 16. Mai 2019, 19:00 Uhr
 ### im Gasthaus Bimesmeier
 -

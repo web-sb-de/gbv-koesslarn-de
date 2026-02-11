@@ -2,7 +2,7 @@
 # Jahres­programm 2022
 -
 -
-## Jahreshaupt­versammlung
+## Jahres&shy;haupt&shy;versammlung
 ### Donnerstag, 05.05.2022, 19:30 Uhr
 ### im Gasthaus Bimesmeier
 Im Anschluss Vortrag:

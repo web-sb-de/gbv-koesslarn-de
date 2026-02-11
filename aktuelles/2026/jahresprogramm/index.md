@@ -7,7 +7,7 @@
 ### Gasthaus Bimesmeier
 -
 -
-## Jahreshaupt­versammlung
+## Jahres&shy;haupt&shy;versammlung
 ### Donnerstag, 09.04.2026, 19:00 Uhr
 ### Gasthaus Bimesmeier
 Anschließend vermittelt Otto Bichlmeier aus Haarbach interessantes Gartenwissen und steht für Fragen rund um den Garten zur Verfügung.

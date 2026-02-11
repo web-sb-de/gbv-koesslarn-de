@@ -2,7 +2,7 @@
 # Jahres­programm 2023
 -
 -
-## Jahreshaupt­versammlung
+## Jahres&shy;haupt&shy;versammlung
 ### Donnerstag, 06.04.2023, 9:30 Uhr
 ### im Gasthaus Bimesmeier
 Im Anschluss Vortrag:
