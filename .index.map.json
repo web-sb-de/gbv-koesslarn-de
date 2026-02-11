@@ -46,6 +46,7 @@
       "/aktuelles/2023",
       "/aktuelles/2024",
       "/aktuelles/2025",
+      "/aktuelles/2026",
       "/aktuelles/kategorien"
     ]
   },
@@ -494,6 +495,21 @@
       "/aktuelles/2025/herbstfest",
       "/aktuelles/2025/jahresprogramm",
       "/aktuelles/2025/kripperlweg"
+    ]
+  },
+  "/aktuelles/2026": {
+    "title": "2026",
+    "description": "Unser Vereinsjahr 2026 im Überblick.",
+    "icon": "calendar",
+    "sort": "date",
+    "weight": 2,
+    "date": "2026-01-01",
+    "list": true,
+    "navbar": false,
+    "kategorien": [],
+    "parent": "/aktuelles",
+    "children": [
+      "/aktuelles/2026/jahresprogramm"
     ]
   },
   "/aktuelles/kategorien": {
@@ -1190,6 +1206,19 @@
     "list": false,
     "navbar": false,
     "parent": "/aktuelles/2025",
+    "children": []
+  },
+  "/aktuelles/2026/jahresprogramm": {
+    "title": "Jahresprogramm 2026",
+    "description": "Das Jahresprogramm 2026",
+    "icon": "calendar",
+    "sort": "date",
+    "weight": 2,
+    "date": "2026-01-01",
+    "list": false,
+    "navbar": false,
+    "kategorien": [],
+    "parent": "/aktuelles/2026",
     "children": []
   }
 }

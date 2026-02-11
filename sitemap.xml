@@ -175,6 +175,12 @@
     <priority>0.5</priority>
   </url>
 <url>
+    <loc>https://gbv-koesslarn.de/aktuelles/2026</loc>
+    <lastmod>2026-02-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+<url>
     <loc>https://gbv-koesslarn.de/aktuelles/kategorien</loc>
     <lastmod>2026-02-11</lastmod>
     <changefreq>weekly</changefreq>
@@ -464,6 +470,12 @@
   </url>
 <url>
     <loc>https://gbv-koesslarn.de/aktuelles/2025/kripperlweg</loc>
+    <lastmod>2026-02-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+<url>
+    <loc>https://gbv-koesslarn.de/aktuelles/2026/jahresprogramm</loc>
     <lastmod>2026-02-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
