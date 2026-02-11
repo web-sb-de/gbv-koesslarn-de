@@ -1,0 +1,8 @@
+{
+  "title": "Kategorien",
+  "description": "Alle Kategorien im Überblick.",
+  "list": true,
+  "sort": "title",
+  "icon": "tag",
+  "navbar": false
+}

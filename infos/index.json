@@ -1,0 +1,9 @@
+{
+  "title": "Infos",
+  "description": "Hier findest du alle wichtigen Informationen rund um unseren Verein.",
+  "icon": "info",
+  "navbar": true,
+  "list": true,
+  "sort": "weight",
+  "weight": 3
+}

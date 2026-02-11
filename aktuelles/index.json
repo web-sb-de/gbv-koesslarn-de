@@ -1,0 +1,9 @@
+{
+  "title": "Aktuelles",
+  "description": "Unsere Vereinsjahre im Überblick.",
+  "icon": "calendar",
+  "sort": "date",
+  "navbar": true,
+  "list": true,
+  "weight": 2
+}
