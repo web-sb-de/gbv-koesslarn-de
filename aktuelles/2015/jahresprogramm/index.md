@@ -1,5 +1,5 @@
 -
-# Jahres­programm 2015
+# Jahres&shy;programm 2015
 -
 -
 ## Jahres&shy;haupt&shy;versammlung
@@ -9,13 +9,13 @@ anschl. Vortrag über „Seniorengärten pflegeleicht gestalten“
 Referent: Leopold Haschka
 -
 -
-## Weidenflecht­kurs-Rankobjekte
+## Weiden&shy;flechtkurs-Rankobjekte
 ### Dienstag, 14. April 2015, 18:00 Uhr
 ### Treff um 17:45 am Marktplatz
 Referentin: Conny Raab
 -
 -
-## Pflanzentausch­börse
+## Pflanzen&shy;tausch&shy;börse
 ### Samstag, 02. Mai 2015, ab 9:00 Uhr
 ### Marktplatz, Durchgang Piller
 -

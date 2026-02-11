@@ -1,5 +1,5 @@
 -
-# Jahres­programm 2023
+# Jahres&shy;programm 2023
 -
 -
 ## Jahres&shy;haupt&shy;versammlung
@@ -10,18 +10,18 @@ Im Anschluss Vortrag:
 Referent: Peter Gasteiger, Gärtner in der Klostergärtnerei Gars
 -
 -
-## Pflanzentausch­börse
+## Pflanzen&shy;tausch&shy;börse
 ### Samstag, 06.05.2023, ab 14 Uhr
 ### im Kirchenhof
 mit Kaffee und Kuchen
 -
 -
-## Gartenbau­verein-Stammtisch
+## Garten&shy;bauverein-Stammtisch
 ### Freitag, 30.06.2023, um 18 Uhr
 ### im Gasthaus Bimesmeier
 -
 -
-## Gartenbau­verein-Stammtisch
+## Garten&shy;bauverein-Stammtisch
 ### Donnerstag, 27.07.2023, um 19 Uhr
 ### im Gasthaus Bimesmeier
 Wir treffen wir uns regelmäßig jeden letzten Donnerstag im Monat.

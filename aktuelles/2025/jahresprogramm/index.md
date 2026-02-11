@@ -1,5 +1,5 @@
 -
-# Jahres­programm 2025
+# Jahres&shy;programm 2025
 -
 -
 ## Jahres&shy;haupt&shy;versammlung
@@ -10,7 +10,7 @@ Im Anschluss Vortrag:
 Referent: Alois Schrögmeier
 -
 -
-## Pflanzentausch­börse
+## Pflanzen&shy;tausch&shy;börse
 ### Samstag, 03.05.2025, ab 14 Uhr
 ### im Kirchenhof
 mit Kaffee und Kuchen

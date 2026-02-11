@@ -4,7 +4,7 @@
 ![Kripperlweg](cover.min.webp)
 ---
 ---
-# Kripperl­weg
+# Krippel&shy;weg
 Lassen Sie sich verzaubern von den vielfältigen Krippendarstellungen entlang unseres Weges.
 [Anfahrt planen](https://www.google.com/maps?q=Krippenwanderweg,+94149+Kößlarn)
 ---

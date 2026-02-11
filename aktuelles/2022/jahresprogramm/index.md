@@ -1,5 +1,5 @@
 -
-# Jahres­programm 2022
+# Jahres&shy;programm 2022
 -
 -
 ## Jahres&shy;haupt&shy;versammlung
@@ -10,7 +10,7 @@ Im Anschluss Vortrag:
 Referent: Alois Schrögmeier
 -
 -
-## Pflanzentausch­börse
+## Pflanzen&shy;tausch&shy;börse
 ### Samstag, 07.05.2022, ab 14:00 Uhr
 ### im Kirchenhof
 mit Kaffee und Kuchen

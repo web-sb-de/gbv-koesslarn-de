@@ -1,5 +1,5 @@
 -
-# Jahres­programm 2014
+# Jahres&shy;programm 2014
 -
 -
 ## Jahres&shy;haupt&shy;versammlung
@@ -8,12 +8,12 @@
 anschl. Vortrag über Kräuter, Referentin: Frau Eder
 -
 -
-## Pflanzentausch­börse
+## Pflanzen&shy;tausch&shy;börse
 ### Samstag, 03. Mai 2014, ab 9:00 Uhr
 mit Kaffee und Kuchen
 -
 -
-## Fahrt zur Landesgarten­schau Deggendorf
+## Fahrt zur Landes&shy;garten&shy;schau Deggendorf
 ### Samstag, 31. Mai 2014, 9 Uhr
 ### Abfahrt am Marktplatz
 -

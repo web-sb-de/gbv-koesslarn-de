@@ -1,5 +1,5 @@
 -
-# Jahresprogramm 2026
+# Jahres&shy;programm 2026
 -
 -
 ## Stammtisch
@@ -13,7 +13,7 @@
 Anschließend vermittelt Otto Bichlmeier aus Haarbach interessantes Gartenwissen und steht für Fragen rund um den Garten zur Verfügung.
 -
 -
-## Pflanzentausch­börse
+## Pflanzen&shy;tausch&shy;börse
 ### Samstag, 25.04.2026, ab 14 Uhr
 ### Kirchenhof
 mit Kaffee und Kuchen

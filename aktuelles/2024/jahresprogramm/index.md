@@ -1,8 +1,8 @@
 -
-# Jahres­programm 2024
+# Jahres&shy;programm 2024
 -
 -
-## Baumschneide­kurs
+## Baum&shy;schneide&shy;kurs
 ### Samstag, 09.03.2024, 9 Uhr
 ### beim Bauhof
 -
@@ -20,7 +20,7 @@ Referentin: Brigitte Murla
 ### beim Bimesmeier
 -
 -
-## Pflanzentausch­börse
+## Pflanzen&shy;tausch&shy;börse
 ### Samstag, 04.05.2024, ab 14 Uhr
 ### im Kirchenhof
 mit Kaffee und Kuchen
@@ -30,14 +30,14 @@ mit Kaffee und Kuchen
 ### Freitag, 28.06. und Samstag 29.06.2024
 -
 -
-## Kräuter­wanderung
+## Kräuter&shy;wanderung
 ### Montag, 12.08.2024, 17:30 Uhr
 ### Treff Parkplatz Grafenwald
 Kosten 10 € für Nichtmitglieder | 20 € für Nichtmitglieder
 max. 15 Teilnehmer, Anmeldung bei Karin Hartl - T 08536/1337 (abends)
 -
 -
-## Kräuter­wanderung
+## Kräuter&shy;wanderung
 ### Dienstag, 27.08.2024, 17:30 Uhr
 ### Treff Parkplatz Grafenwald
 Kosten 10 € für Nichtmitglieder | 20 € für Nichtmitglieder
