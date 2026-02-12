@@ -129,7 +129,7 @@
     "kategorien": [],
     "parent": "/aktuelles",
     "children": [
-      "/aktuelles/1997/zeitung"
+      "/aktuelles/1997/jhv"
     ]
   },
   "/aktuelles/2001": {
@@ -146,7 +146,7 @@
     "kategorien": [],
     "parent": "/aktuelles",
     "children": [
-      "/aktuelles/2001/zeitung"
+      "/aktuelles/2001/jhv"
     ]
   },
   "/aktuelles/2002": {
@@ -163,7 +163,7 @@
     "kategorien": [],
     "parent": "/aktuelles",
     "children": [
-      "/aktuelles/2002/zeitung"
+      "/aktuelles/2002/jhv"
     ]
   },
   "/aktuelles/2003": {
@@ -180,7 +180,7 @@
     "kategorien": [],
     "parent": "/aktuelles",
     "children": [
-      "/aktuelles/2003/zeitung"
+      "/aktuelles/2003/jhv"
     ]
   },
   "/aktuelles/2004": {
@@ -197,7 +197,7 @@
     "kategorien": [],
     "parent": "/aktuelles",
     "children": [
-      "/aktuelles/2004/zeitung"
+      "/aktuelles/2004/jhv"
     ]
   },
   "/aktuelles/2005": {
@@ -214,7 +214,7 @@
     "kategorien": [],
     "parent": "/aktuelles",
     "children": [
-      "/aktuelles/2005/zeitung"
+      "/aktuelles/2005/jhv"
     ]
   },
   "/aktuelles/2006": {
@@ -231,7 +231,7 @@
     "kategorien": [],
     "parent": "/aktuelles",
     "children": [
-      "/aktuelles/2006/zeitung"
+      "/aktuelles/2006/jhv"
     ]
   },
   "/aktuelles/2007": {
@@ -248,7 +248,7 @@
     "kategorien": [],
     "parent": "/aktuelles",
     "children": [
-      "/aktuelles/2007/zeitung"
+      "/aktuelles/2007/jhv"
     ]
   },
   "/aktuelles/2008": {
@@ -265,7 +265,7 @@
     "kategorien": [],
     "parent": "/aktuelles",
     "children": [
-      "/aktuelles/2008/zeitung"
+      "/aktuelles/2008/jhv"
     ]
   },
   "/aktuelles/2009": {
@@ -282,7 +282,7 @@
     "kategorien": [],
     "parent": "/aktuelles",
     "children": [
-      "/aktuelles/2009/zeitung"
+      "/aktuelles/2009/jhv"
     ]
   },
   "/aktuelles/2010": {
@@ -299,7 +299,7 @@
     "kategorien": [],
     "parent": "/aktuelles",
     "children": [
-      "/aktuelles/2010/zeitung"
+      "/aktuelles/2010/jhv"
     ]
   },
   "/aktuelles/2011": {
@@ -316,7 +316,7 @@
     "kategorien": [],
     "parent": "/aktuelles",
     "children": [
-      "/aktuelles/2011/zeitung"
+      "/aktuelles/2011/jhv"
     ]
   },
   "/aktuelles/2012": {
@@ -333,7 +333,7 @@
     "kategorien": [],
     "parent": "/aktuelles",
     "children": [
-      "/aktuelles/2012/zeitung"
+      "/aktuelles/2012/jhv"
     ]
   },
   "/aktuelles/2013": {
@@ -350,7 +350,7 @@
     "kategorien": [],
     "parent": "/aktuelles",
     "children": [
-      "/aktuelles/2013/zeitung"
+      "/aktuelles/2013/jhv"
     ]
   },
   "/aktuelles/2014": {
@@ -367,7 +367,7 @@
     "kategorien": [],
     "parent": "/aktuelles",
     "children": [
-      "/aktuelles/2014/zeitung",
+      "/aktuelles/2014/jhv",
       "/aktuelles/2014/jahresprogramm"
     ]
   },
@@ -385,7 +385,7 @@
     "kategorien": [],
     "parent": "/aktuelles",
     "children": [
-      "/aktuelles/2015/zeitung",
+      "/aktuelles/2015/jhv",
       "/aktuelles/2015/jahresprogramm"
     ]
   },
@@ -403,6 +403,7 @@
     "kategorien": [],
     "parent": "/aktuelles",
     "children": [
+      "/aktuelles/2016/jhv",
       "/aktuelles/2016/jahresprogramm"
     ]
   },
@@ -421,8 +422,8 @@
     "parent": "/aktuelles",
     "children": [
       "/aktuelles/2017/gruendungsfest",
+      "/aktuelles/2017/jhv",
       "/aktuelles/2017/pnp-17112017",
-      "/aktuelles/2017/pnp-22032017",
       "/aktuelles/2017/jahresprogramm"
     ]
   },
@@ -441,7 +442,7 @@
     "parent": "/aktuelles",
     "children": [
       "/aktuelles/2018/apfelsaft",
-      "/aktuelles/2018/bericht-jhv--gbv-koesslarn",
+      "/aktuelles/2018/jhv",
       "/aktuelles/2018/saftpressen",
       "/aktuelles/2018/jahresprogramm"
     ]
@@ -460,8 +461,8 @@
     "kategorien": [],
     "parent": "/aktuelles",
     "children": [
-      "/aktuelles/2019/bericht-jhv",
       "/aktuelles/2019/hochbeet",
+      "/aktuelles/2019/jhv",
       "/aktuelles/2019/pflanzaktion",
       "/aktuelles/2019/saftpressen",
       "/aktuelles/2019/jahresprogramm"
@@ -481,7 +482,7 @@
     "kategorien": [],
     "parent": "/aktuelles",
     "children": [
-      "/aktuelles/2021/bericht-jhv",
+      "/aktuelles/2021/jhv",
       "/aktuelles/2021/jahresprogramm"
     ]
   },
@@ -499,8 +500,8 @@
     "kategorien": [],
     "parent": "/aktuelles",
     "children": [
-      "/aktuelles/2022/bericht-jhv",
       "/aktuelles/2022/herbstfest",
+      "/aktuelles/2022/jhv",
       "/aktuelles/2022/pflanzentauschboerse",
       "/aktuelles/2022/jahresprogramm"
     ]
@@ -712,9 +713,9 @@
     "parent": "/kategorien",
     "children": []
   },
-  "/aktuelles/1997/zeitung": {
+  "/aktuelles/1997/jhv": {
     "cover": "/cover.min.webp",
-    "title": "Zeitungsbericht 1997",
+    "title": "Jahreshauptversammlung 1997",
     "description": "Unser Vereinsjahr 1997 im Überblick.",
     "icon": "newspaper",
     "depth": 0,
@@ -727,9 +728,9 @@
     "parent": "/aktuelles/1997",
     "children": []
   },
-  "/aktuelles/2001/zeitung": {
+  "/aktuelles/2001/jhv": {
     "cover": "/cover.min.webp",
-    "title": "Zeitungsbericht 2001",
+    "title": "Jahreshauptversammlung 2001",
     "description": "Unser Vereinsjahr 2001 im Überblick.",
     "icon": "newspaper",
     "depth": 0,
@@ -742,9 +743,9 @@
     "parent": "/aktuelles/2001",
     "children": []
   },
-  "/aktuelles/2002/zeitung": {
+  "/aktuelles/2002/jhv": {
     "cover": "/cover.min.webp",
-    "title": "Zeitungsbericht 2002",
+    "title": "Jahreshauptversammlung 2002",
     "description": "Unser Vereinsjahr 2002 im Überblick.",
     "icon": "newspaper",
     "depth": 0,
@@ -757,9 +758,9 @@
     "parent": "/aktuelles/2002",
     "children": []
   },
-  "/aktuelles/2003/zeitung": {
+  "/aktuelles/2003/jhv": {
     "cover": "/cover.min.webp",
-    "title": "Zeitungsbericht 2003",
+    "title": "Jahreshauptversammlung 2003",
     "description": "Unser Vereinsjahr 2003 im Überblick.",
     "icon": "newspaper",
     "depth": 0,
@@ -772,9 +773,9 @@
     "parent": "/aktuelles/2003",
     "children": []
   },
-  "/aktuelles/2004/zeitung": {
+  "/aktuelles/2004/jhv": {
     "cover": "/cover.min.webp",
-    "title": "Zeitungsbericht 2004",
+    "title": "Jahreshauptversammlung 2004",
     "description": "Unser Vereinsjahr 2004 im Überblick.",
     "icon": "newspaper",
     "depth": 0,
@@ -787,9 +788,9 @@
     "parent": "/aktuelles/2004",
     "children": []
   },
-  "/aktuelles/2005/zeitung": {
+  "/aktuelles/2005/jhv": {
     "cover": "/cover.min.webp",
-    "title": "Zeitungsbericht 2005",
+    "title": "Jahreshauptversammlung 2005",
     "description": "Unser Vereinsjahr 2005 im Überblick.",
     "icon": "newspaper",
     "depth": 0,
@@ -802,9 +803,9 @@
     "parent": "/aktuelles/2005",
     "children": []
   },
-  "/aktuelles/2006/zeitung": {
+  "/aktuelles/2006/jhv": {
     "cover": "/cover.min.webp",
-    "title": "Zeitungsbericht 2006",
+    "title": "Jahreshauptversammlung 2006",
     "description": "Unser Vereinsjahr 2006 im Überblick.",
     "icon": "newspaper",
     "depth": 0,
@@ -817,9 +818,9 @@
     "parent": "/aktuelles/2006",
     "children": []
   },
-  "/aktuelles/2007/zeitung": {
+  "/aktuelles/2007/jhv": {
     "cover": "/cover.min.webp",
-    "title": "Zeitungsbericht 2007",
+    "title": "Jahreshauptversammlung 2007",
     "description": "Unser Vereinsjahr 2007 im Überblick.",
     "icon": "newspaper",
     "depth": 0,
@@ -832,9 +833,9 @@
     "parent": "/aktuelles/2007",
     "children": []
   },
-  "/aktuelles/2008/zeitung": {
+  "/aktuelles/2008/jhv": {
     "cover": "/cover.min.webp",
-    "title": "Zeitungsbericht 2008",
+    "title": "Jahreshauptversammlung 2008",
     "description": "Unser Vereinsjahr 2008 im Überblick.",
     "icon": "newspaper",
     "depth": 0,
@@ -847,9 +848,9 @@
     "parent": "/aktuelles/2008",
     "children": []
   },
-  "/aktuelles/2009/zeitung": {
+  "/aktuelles/2009/jhv": {
     "cover": "/cover.min.webp",
-    "title": "Zeitungsbericht 2009",
+    "title": "Jahreshauptversammlung 2009",
     "description": "Unser Vereinsjahr 2009 im Überblick.",
     "icon": "newspaper",
     "depth": 0,
@@ -862,9 +863,9 @@
     "parent": "/aktuelles/2009",
     "children": []
   },
-  "/aktuelles/2010/zeitung": {
+  "/aktuelles/2010/jhv": {
     "cover": "/cover.min.webp",
-    "title": "Zeitungsbericht 2010",
+    "title": "Jahreshauptversammlung 2010",
     "description": "Unser Vereinsjahr 2010 im Überblick.",
     "icon": "newspaper",
     "depth": 0,
@@ -877,9 +878,9 @@
     "parent": "/aktuelles/2010",
     "children": []
   },
-  "/aktuelles/2011/zeitung": {
+  "/aktuelles/2011/jhv": {
     "cover": "/cover.min.webp",
-    "title": "Zeitungsbericht 2011",
+    "title": "Jahreshauptversammlung 2011",
     "description": "Unser Vereinsjahr 2011 im Überblick.",
     "icon": "newspaper",
     "depth": 0,
@@ -892,9 +893,9 @@
     "parent": "/aktuelles/2011",
     "children": []
   },
-  "/aktuelles/2012/zeitung": {
+  "/aktuelles/2012/jhv": {
     "cover": "/cover.min.webp",
-    "title": "Zeitungsbericht 2012",
+    "title": "Jahreshauptversammlung 2012",
     "description": "Unser Vereinsjahr 2012 im Überblick.",
     "icon": "newspaper",
     "depth": 0,
@@ -907,9 +908,9 @@
     "parent": "/aktuelles/2012",
     "children": []
   },
-  "/aktuelles/2013/zeitung": {
+  "/aktuelles/2013/jhv": {
     "cover": "/cover.min.webp",
-    "title": "Zeitungsbericht 2013",
+    "title": "Jahreshauptversammlung 2013",
     "description": "Unser Vereinsjahr 2013 im Überblick.",
     "icon": "newspaper",
     "depth": 0,
@@ -937,9 +938,9 @@
     "parent": "/aktuelles/2014",
     "children": []
   },
-  "/aktuelles/2014/zeitung": {
+  "/aktuelles/2014/jhv": {
     "cover": "/cover.min.webp",
-    "title": "Zeitungsbericht 2014",
+    "title": "Jahreshauptversammlung 2014",
     "description": "Unser Vereinsjahr 2014 im Überblick.",
     "icon": "newspaper",
     "depth": 0,
@@ -967,9 +968,9 @@
     "parent": "/aktuelles/2015",
     "children": []
   },
-  "/aktuelles/2015/zeitung": {
+  "/aktuelles/2015/jhv": {
     "cover": "/cover.min.webp",
-    "title": "Zeitungsbericht 2015",
+    "title": "Jahreshauptversammlung 2015",
     "description": "Unser Vereinsjahr 2015 im Überblick.",
     "icon": "newspaper",
     "depth": 0,
@@ -990,6 +991,21 @@
     "depth": 0,
     "date": "2016-01-01",
     "weight": 21,
+    "sort": "date",
+    "list": false,
+    "navbar": false,
+    "kategorien": [],
+    "parent": "/aktuelles/2016",
+    "children": []
+  },
+  "/aktuelles/2016/jhv": {
+    "cover": "/cover.min.webp",
+    "title": "Jahreshauptversammlung 2016",
+    "description": "Unser Vereinsjahr 2016 im Überblick.",
+    "icon": "newspaper",
+    "depth": 0,
+    "date": "2016-01-01",
+    "weight": 2,
     "sort": "date",
     "list": false,
     "navbar": false,
@@ -1027,9 +1043,9 @@
     "parent": "/aktuelles/2017",
     "children": []
   },
-  "/aktuelles/2017/pnp-17112017": {
+  "/aktuelles/2017/jhv": {
     "cover": "/cover.min.webp",
-    "title": "PNP Bericht 17.11.2017",
+    "title": "Jahreshauptversammlung 2017",
     "description": "Unser Vereinsjahr 2017 im Überblick.",
     "icon": "newspaper",
     "depth": 0,
@@ -1042,9 +1058,9 @@
     "parent": "/aktuelles/2017",
     "children": []
   },
-  "/aktuelles/2017/pnp-22032017": {
+  "/aktuelles/2017/pnp-17112017": {
     "cover": "/cover.min.webp",
-    "title": "PNP Bericht 22.03.2017",
+    "title": "PNP Bericht 17.11.2017",
     "description": "Unser Vereinsjahr 2017 im Überblick.",
     "icon": "newspaper",
     "depth": 0,
@@ -1072,21 +1088,6 @@
     "parent": "/aktuelles/2018",
     "children": []
   },
-  "/aktuelles/2018/bericht-jhv--gbv-koesslarn": {
-    "cover": "/cover.min.webp",
-    "title": "Bericht JHV 2018",
-    "description": "Unser Vereinsjahr 2018 im Überblick.",
-    "icon": "newspaper",
-    "depth": 0,
-    "date": "2018-01-01",
-    "weight": 2,
-    "sort": "date",
-    "list": false,
-    "navbar": false,
-    "kategorien": [],
-    "parent": "/aktuelles/2018",
-    "children": []
-  },
   "/aktuelles/2018/jahresprogramm": {
     "cover": "/cover.min.webp",
     "title": "Jahresprogramm 2018",
@@ -1095,6 +1096,21 @@
     "depth": 0,
     "date": "2018-01-01",
     "weight": 21,
+    "sort": "date",
+    "list": false,
+    "navbar": false,
+    "kategorien": [],
+    "parent": "/aktuelles/2018",
+    "children": []
+  },
+  "/aktuelles/2018/jhv": {
+    "cover": "/cover.min.webp",
+    "title": "Jahreshauptversammlung 2018",
+    "description": "Unser Vereinsjahr 2018 im Überblick.",
+    "icon": "newspaper",
+    "depth": 0,
+    "date": "2018-01-01",
+    "weight": 2,
     "sort": "date",
     "list": false,
     "navbar": false,
@@ -1115,21 +1131,6 @@
     "navbar": false,
     "kategorien": [],
     "parent": "/aktuelles/2018",
-    "children": []
-  },
-  "/aktuelles/2019/bericht-jhv": {
-    "cover": "/cover.min.webp",
-    "title": "Bericht JHV 2019",
-    "description": "Unser Vereinsjahr 2019 im Überblick.",
-    "icon": "newspaper",
-    "depth": 0,
-    "date": "2019-01-01",
-    "weight": 2,
-    "sort": "date",
-    "list": false,
-    "navbar": false,
-    "kategorien": [],
-    "parent": "/aktuelles/2019",
     "children": []
   },
   "/aktuelles/2019/hochbeet": {
@@ -1155,6 +1156,21 @@
     "depth": 0,
     "date": "2019-01-01",
     "weight": 21,
+    "sort": "date",
+    "list": false,
+    "navbar": false,
+    "kategorien": [],
+    "parent": "/aktuelles/2019",
+    "children": []
+  },
+  "/aktuelles/2019/jhv": {
+    "cover": "/cover.min.webp",
+    "title": "Jahreshauptversammlung 2019",
+    "description": "Unser Vereinsjahr 2019 im Überblick.",
+    "icon": "newspaper",
+    "depth": 0,
+    "date": "2019-01-01",
+    "weight": 2,
     "sort": "date",
     "list": false,
     "navbar": false,
@@ -1192,21 +1208,6 @@
     "parent": "/aktuelles/2019",
     "children": []
   },
-  "/aktuelles/2021/bericht-jhv": {
-    "cover": "/cover.min.webp",
-    "title": "Bericht JHV 2021",
-    "description": "Unser Vereinsjahr 2021 im Überblick.",
-    "icon": "newspaper",
-    "depth": 0,
-    "date": "2021-01-01",
-    "weight": 2,
-    "sort": "date",
-    "list": false,
-    "navbar": false,
-    "kategorien": [],
-    "parent": "/aktuelles/2021",
-    "children": []
-  },
   "/aktuelles/2021/jahresprogramm": {
     "cover": "/cover.min.webp",
     "title": "Jahresprogramm 2021",
@@ -1222,19 +1223,19 @@
     "parent": "/aktuelles/2021",
     "children": []
   },
-  "/aktuelles/2022/bericht-jhv": {
+  "/aktuelles/2021/jhv": {
     "cover": "/cover.min.webp",
-    "title": "Bericht JHV 2022",
-    "description": "Unser Vereinsjahr 2022 im Überblick.",
+    "title": "Jahreshauptversammlung 2021",
+    "description": "Unser Vereinsjahr 2021 im Überblick.",
     "icon": "newspaper",
     "depth": 0,
-    "date": "2022-01-01",
+    "date": "2021-01-01",
     "weight": 2,
     "sort": "date",
     "list": false,
     "navbar": false,
     "kategorien": [],
-    "parent": "/aktuelles/2022",
+    "parent": "/aktuelles/2021",
     "children": []
   },
   "/aktuelles/2022/herbstfest": {
@@ -1262,6 +1263,21 @@
     "depth": 0,
     "date": "2022-01-01",
     "weight": 21,
+    "sort": "date",
+    "list": false,
+    "navbar": false,
+    "kategorien": [],
+    "parent": "/aktuelles/2022",
+    "children": []
+  },
+  "/aktuelles/2022/jhv": {
+    "cover": "/cover.min.webp",
+    "title": "Jahreshauptversammlung 2022",
+    "description": "Unser Vereinsjahr 2022 im Überblick.",
+    "icon": "newspaper",
+    "depth": 0,
+    "date": "2022-01-01",
+    "weight": 2,
     "sort": "date",
     "list": false,
     "navbar": false,
