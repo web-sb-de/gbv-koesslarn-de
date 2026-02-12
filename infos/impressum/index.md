@@ -1,7 +1,7 @@
 -
 # Impressum
 ### Vertretungs&shy;berechtigt und inhaltlich verantwortlich gemäß § 5 TMG und § 55 Abs. 2 RStV
-Verein für Gartenbau und Landespflege Kößlarn e.V. 
+Verein für Gartenbau und Landespflege Kößlarn
 Karin Hartl, Vorstand 
 Danglöd 28
 94149 Kößlarn

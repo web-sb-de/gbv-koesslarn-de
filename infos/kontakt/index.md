@@ -1,6 +1,6 @@
 -
 # Kontakt
-Verein für Gartenbau und Landespflege Kößlarn e.V. 
+Verein für Gartenbau und Landespflege Kößlarn
 Karin Hartl, Vorstand 
 Danglöd 28
 94149 Kößlarn 
