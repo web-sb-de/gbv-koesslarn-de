@@ -110,6 +110,7 @@
     "kategorien": [],
     "parent": "/",
     "children": [
+      "/kategorien/baumschneidekurs",
       "/kategorien/herbstfest",
       "/kategorien/kripperlweg",
       "/kategorien/pflanzentauschbörse"
@@ -573,7 +574,9 @@
     "kategorien": [],
     "parent": "/aktuelles",
     "children": [
-      "/aktuelles/2026/jahresprogramm"
+      "/aktuelles/2026/baumschneidekurs",
+      "/aktuelles/2026/jahresprogramm",
+      "/aktuelles/2026/pflanzentauschboerse"
     ]
   },
   "/aktuelles/kategorien": {
@@ -666,6 +669,21 @@
     "navbar": false,
     "kategorien": [],
     "parent": "/infos",
+    "children": []
+  },
+  "/kategorien/baumschneidekurs": {
+    "cover": "/cover.min.webp",
+    "title": "baumschneidekurs",
+    "description": "Alle Seiten zur Kategorie baumschneidekurs",
+    "icon": "tag",
+    "depth": 0,
+    "date": null,
+    "weight": 999,
+    "sort": "date",
+    "list": false,
+    "navbar": false,
+    "kategorien": [],
+    "parent": "/kategorien",
     "children": []
   },
   "/kategorien/herbstfest": {
@@ -1381,18 +1399,52 @@
     "parent": "/aktuelles/2025",
     "children": []
   },
+  "/aktuelles/2026/baumschneidekurs": {
+    "cover": "/aktuelles/2026/baumschneidekurs/cover.min.webp",
+    "title": "Baumschneidekurs 2026",
+    "description": "Lernen Sie in Theorie und Praxis den Richtigen Schnitt von Obst- und Zierbäumen kennnen.",
+    "icon": "park",
+    "depth": 0,
+    "date": "2026-03-14",
+    "weight": 2,
+    "sort": "date",
+    "kategorien": [
+      "baumschneidekurs"
+    ],
+    "list": false,
+    "navbar": false,
+    "parent": "/aktuelles/2026",
+    "children": []
+  },
   "/aktuelles/2026/jahresprogramm": {
     "cover": "/cover.min.webp",
     "title": "Jahresprogramm 2026",
     "description": "Das Jahresprogramm 2026",
     "icon": "calendar",
     "depth": 0,
-    "date": "2026-01-01",
+    "date": "2027-01-01",
     "weight": 2,
     "sort": "date",
     "list": false,
     "navbar": false,
     "kategorien": [],
+    "parent": "/aktuelles/2026",
+    "children": []
+  },
+  "/aktuelles/2026/pflanzentauschboerse": {
+    "cover": "/aktuelles/2026/pflanzentauschboerse/cover.min.webp",
+    "title": "Pflanzentauschbörse 2026",
+    "description": "Planzen mirbringen, tauschen und weitergeben.",
+    "icon": "local_florist",
+    "depth": 0,
+    "date": "2026-04-25",
+    "weight": 2,
+    "sort": "date",
+    "kategorien": [
+      "pflanzentauschbörse"
+    ],
+    "list": false,
+    "navbar": false,
     "parent": "/aktuelles/2026",
     "children": []
   }
