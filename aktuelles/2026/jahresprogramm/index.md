@@ -3,7 +3,7 @@
 -
 -
 ## Stammtisch
-### Letzter Donnerstag im Monat, 19:00 Uhr
+### Jeden letzten Donnerstag im Monat, 19:00 Uhr
 ### Gasthaus Bimesmeier
 -
 -
