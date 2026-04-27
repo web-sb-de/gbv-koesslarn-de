@@ -657,7 +657,7 @@
     "children": []
   },
   "/infos/vorstandschaft": {
-    "cover": "/cover.min.webp",
+    "cover": "/infos/vorstandschaft/cover.min.webp",
     "title": "Vorstandschaft",
     "description": "Lerne die Verantwortlichen hinter unserem Verein kennen. Wir stellen dir unsere Vorstandschaft und ihre Aufgaben vor.",
     "icon": "groups",
