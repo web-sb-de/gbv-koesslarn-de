@@ -1,6 +1,7 @@
 
 -
 # Vorstand&shy;schaft
+![Cover](cover.min.webp)
 ==
 ---
 ### Karin Hartl
