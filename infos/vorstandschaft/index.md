@@ -3,7 +3,7 @@
 # Vorstand&shy;schaft
 ![Cover](cover.min.webp)
 v.h.l.: Andreas Wagner, Bernhard Müller, Norbert Hartl, Karin Hartl
-v.v.l: Susi Osterholzer, Anita Plattner, Ulrike Hartl
+v.v.l.: Susi Osterholzer, Anita Plattner, Ulrike Hartl
 -
 -
 ## Funktionen
