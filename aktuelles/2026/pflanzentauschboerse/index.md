@@ -1,2 +1,18 @@
-<script> window.location.href = "cover.min.webp"; </script>
-Falls die Datei nicht automatisch öffnet, klicken Sie bitte[hier](cover.min.webp).
+-
+--
+---
+![Cover](cover.min.webp)
+---
+---
+# Pflanzen&shy;tausch&shy;börse
+### 25.04.2026
+### 14:00 Uhr
+### Kirchhof Kößlarn
+---
+--
+-
+-
+## Impressionen
+![img1](img1.min.webp)
+![img2](img2.min.webp)
+-

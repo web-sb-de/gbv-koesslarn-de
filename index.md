@@ -14,3 +14,10 @@ Für Jung und Alt - jeder ist willkommen.
 ---
 --
 -
+-
+## Aktuelles
+![Stammtisch](stammtisch.min.webp)
+### Stammtisch
+Jeden letzten Donnerstag im Monat ab 19:00 Uhr im Gasthaus Bimesmeier.
+[Alle Termine 2026](/aktuelles/2026)
+-

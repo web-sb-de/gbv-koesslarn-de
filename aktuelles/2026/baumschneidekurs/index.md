@@ -5,6 +5,9 @@
 ---
 ---
 # Baum&shy;schneide&shy;kurs
+### 14.03.2026
+### 09:30 Uhr
+### Grundschule Kößlarn
 ---
 --
 -
