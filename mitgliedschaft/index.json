@@ -1,7 +1,8 @@
 {
   "cover": true,
-  "title": "Mitgliedschaft",
+  "title": "Mitmachen",
   "description": "Werde Teil unseres Vereins! Hier findest du alle Infos zum Beitritt, zu den Beiträgen und deinen Vorteilen.",
   "weight": 2,
+  "navbar": true,
   "icon": "person_add_alt"
 }

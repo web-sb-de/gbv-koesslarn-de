@@ -13,6 +13,7 @@
     "parent": null,
     "children": [
       "/aktuelles",
+      "/mitgliedschaft",
       "/infos",
       "/404",
       "/kategorien"
@@ -90,7 +91,6 @@
     "parent": "/",
     "children": [
       "/infos/vorstandschaft",
-      "/infos/mitgliedschaft",
       "/infos/kontakt",
       "/infos/impressum",
       "/infos/datenschutz"
@@ -115,6 +115,20 @@
       "/kategorien/kripperlweg",
       "/kategorien/pflanzentauschbörse"
     ]
+  },
+  "/mitgliedschaft": {
+    "cover": "/mitgliedschaft/cover.min.webp",
+    "title": "Mitmachen",
+    "description": "Werde Teil unseres Vereins! Hier findest du alle Infos zum Beitritt, zu den Beiträgen und deinen Vorteilen.",
+    "icon": "person_add_alt",
+    "depth": 0,
+    "date": null,
+    "weight": 2,
+    "navbar": true,
+    "list": false,
+    "kategorien": [],
+    "parent": "/",
+    "children": []
   },
   "/aktuelles/1997": {
     "cover": "/cover.min.webp",
@@ -635,21 +649,6 @@
     "weight": 3,
     "sort": "weight",
     "aliases": {},
-    "list": false,
-    "navbar": false,
-    "kategorien": [],
-    "parent": "/infos",
-    "children": []
-  },
-  "/infos/mitgliedschaft": {
-    "cover": "/infos/mitgliedschaft/cover.min.webp",
-    "title": "Mitgliedschaft",
-    "description": "Werde Teil unseres Vereins! Hier findest du alle Infos zum Beitritt, zu den Beiträgen und deinen Vorteilen.",
-    "icon": "person_add_alt",
-    "depth": 0,
-    "date": null,
-    "weight": 2,
-    "sort": "weight",
     "list": false,
     "navbar": false,
     "kategorien": [],
