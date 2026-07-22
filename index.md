@@ -14,8 +14,8 @@ Für Jung und Alt - jeder ist willkommen.
 -
 -
 ## Aktuelles
-![Stammtisch](stammtisch.min.webp)
-### Stammtisch
-Jeden letzten Donnerstag im Monat ab 19:00 Uhr im Gasthaus Bimesmeier.
+![Herbstfest](/aktuelles/2026/herbstfest/cover.min.webp)
+### Herbstfest 2026
+Am 20. September 2026 findet unser jährliches Herbstfest statt.
 [Alle Termine 2026](/aktuelles/2026)
 -

@@ -287,6 +287,7 @@
     "parent": "/aktuelles",
     "children": [
       "/aktuelles/2026/baumschneidekurs",
+      "/aktuelles/2026/herbstfest",
       "/aktuelles/2026/jahresprogramm",
       "/aktuelles/2026/pflanzentauschboerse"
     ]
@@ -965,6 +966,23 @@
     "sort": "date",
     "kategorien": [
       "baumschneidekurs"
+    ],
+    "list": false,
+    "navbar": false,
+    "parent": "/aktuelles/2026",
+    "children": []
+  },
+  "/aktuelles/2026/herbstfest": {
+    "cover": "/aktuelles/2026/herbstfest/cover.min.webp",
+    "title": "Herbstfest 2026",
+    "description": "Unser Vereinsjahr 2026 im Überblick.",
+    "icon": "pumpkin",
+    "depth": 0,
+    "date": "2026-09-20",
+    "weight": 2,
+    "sort": "date",
+    "kategorien": [
+      "herbstfest"
     ],
     "list": false,
     "navbar": false,
