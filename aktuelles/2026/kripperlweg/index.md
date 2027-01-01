@@ -2,6 +2,7 @@
 --
 ---
 ![Kripperlweg](cover.min.webp)
+![Kripperlweg](cover2.min.webp)
 ---
 ---
 # Kripperl&shy;weg
