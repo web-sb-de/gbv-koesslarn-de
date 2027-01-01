@@ -289,6 +289,7 @@
       "/aktuelles/2026/baumschneidekurs",
       "/aktuelles/2026/herbstfest",
       "/aktuelles/2026/jahresprogramm",
+      "/aktuelles/2026/kripperlweg",
       "/aktuelles/2026/pflanzentauschboerse"
     ]
   },
@@ -1001,6 +1002,23 @@
     "list": false,
     "navbar": false,
     "kategorien": [],
+    "parent": "/aktuelles/2026",
+    "children": []
+  },
+  "/aktuelles/2026/kripperlweg": {
+    "cover": "/aktuelles/2026/kripperlweg/cover.min.webp",
+    "title": "Kripperlweg 2025",
+    "description": "Besinnliche Zeit beim Kößlarner Kripperlweg. Entdecke wunderschöne Krippen auf einem Spaziergang.",
+    "icon": "star",
+    "depth": 0,
+    "date": "2025-12-13",
+    "weight": 2,
+    "sort": "date",
+    "kategorien": [
+      "kripperlweg"
+    ],
+    "list": false,
+    "navbar": false,
     "parent": "/aktuelles/2026",
     "children": []
   },
