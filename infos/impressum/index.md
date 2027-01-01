@@ -5,6 +5,7 @@ Verein für Gartenbau und Landespflege Kößlarn
 Karin Hartl, Vorstand 
 Danglöd 28
 94149 Kößlarn
+[Kontakt](https://gbv-koesslarn.de/infos/kontakt/)
 -
 -
 ## Haftungs&shy;ausschluss
